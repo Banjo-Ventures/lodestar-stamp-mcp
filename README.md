@@ -1,5 +1,7 @@
 # lodestar-stamp-mcp
 
+> **Retired 2026-12-16.** The remote MCP URLs below return HTTP 410 (`"status":"retired"`). This package is historical. Do not point an agent at the live hosts expecting a receipt.
+
 Read-only stdio MCP package for Lodestar Stamp receipts.
 
 Agents install it with Streamable HTTP (`https://api.lodestarindex.com/mcp`) or stdio:
